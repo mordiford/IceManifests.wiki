@@ -12,16 +12,20 @@
 - 削ぎ落とされた無駄のないmanifest (以下に挙げる一部のアプリが含まれていません)
     - apps/
         - AudioFX
-            - ViPER4Android派なので
-                - [Material版](http://forum.xda-developers.com/android/software/app-material-viper4android-2-3-4-0u-t3190352) 愛用してます。
-                - 効果実感するほど高い耳持ってないけど。
+            - 動いてなさげなので
+                - あとそのうちViPER4Android使う
         - Calendar
             - Googleカレンダーとか使うでしょどうせ
         - Eleven
             - お好みの音楽プレイヤーあるでしょ皆さん
-            - わたしは [Shuttle+](https://play.google.com/store/apps/details?id=com.simplecity.amp_pro)
+            - わたしは [Shuttle+](https://play.google.com/store/apps/details?id=com.simplecity.amp_pro) とか
         - AICP_OTA
             - 公式以外想定されてないのでもう最初から外した
+- AICP本家に取り込まれる前の翻訳テスト版
+    - frameworks_base
+    - packages_apps_AicpExtras
+    - packages_apps_CMParts
+    - packages_apps_Settings
 
 ## 更新履歴
 
