@@ -1,0 +1,20 @@
+動作報告はTwitterやメールでください。
+
+## 既知の問題点
+
+- セットアップウィザード内でGoogleアカウントにログインするとGooglePlay開発者サービスが繰り返し強制終了するので、一旦ログインせずにさっさとセットアップウィザード抜けてからGoogleアカウントにログインしてください
+- ステータスバー上のバッテリアイコンは **縦向き** か **テキスト** 以外使用不能なのは仕様です(CM側の問題)
+- アンテナピクトに謎の **G** 表示(4GではなくG単体)が出ますが仕様です(CM側？)
+- OnePlus機: 「ジェスチャー」と「追加のボタン設定」でスイッチ色がPixelの青でなく旧来の緑になっているのは仕様です
+
+## ダウンロード
+
+### OnePlus 3 (`oneplus3`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU)
+- kazari-op3-kernel v2.x あります
+    - みんな大好きalucardもばっちりです
+    - KernelAdiutorとかは各自で入れてね
+- 推奨用件(というか手元):
+    - [OxygenOS Open Beta 6](http://downloads.oneplus.net/oneplus-3/oneplus_3_oxygenos_openbeta_6/)
+    - [twrp-3.0.2-22-oneplus3.img](http://forum.xda-developers.com/devdb/project/dl/?id=21065)
