@@ -22,14 +22,14 @@
         - AICP_OTA
             - 公式以外想定されてないのでもう最初から外した
 - AICP本家に取り込まれる前の翻訳テスト版
-    - frameworks_base
-    - packages_apps_AicpExtras
-    - packages_apps_CMParts
-    - packages_apps_Settings
+    - [frameworks_base](https://github.com/mordiford/frameworks_base)
+    - [packages_apps_AicpExtras](https://github.com/mordiford/packages_apps_AicpExtras)
+    - [packages_apps_CMParts](https://github.com/mordiford/packages_apps_CMParts)
+    - [packages_apps_Settings](https://github.com/mordiford/packages_apps_Settings)
 
 ## 更新履歴
 
-- 設定 → AICP Extra → 更新履歴、でビルド時点での更新履歴が出ますのでご活用ください
+- `設定` → `AICP Extra` → `更新履歴` でビルド時点での更新履歴が出ますのでご活用ください
 
 ## インストール方法
 
