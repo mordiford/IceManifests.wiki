@@ -17,4 +17,4 @@
     - KernelAdiutorとかは各自で入れてね
 - 推奨用件(というか手元):
     - [OxygenOS Open Beta 6](http://downloads.oneplus.net/oneplus-3/oneplus_3_oxygenos_openbeta_6/)
-    - [twrp-3.0.2-22-oneplus3.img](http://forum.xda-developers.com/devdb/project/dl/?id=21065)
+    - [twrp-3.0.2-1-28-oneplus3.img](http://forum.xda-developers.com/devdb/project/dl/?id=21835)
