@@ -96,13 +96,13 @@
 ### 翻訳協力
 
 - [Transifex/AICP-ja team](https://www.transifex.com/lindwurm/aicp-ja/)
-    - @droidfivex
-    - @a1ces
+    - Izumi Inami / [@droidfivex](https://github.com/droidfivex)
+    - Sarisia / [@a1ces](https://github.com/a1ces)
 
 ### 機材提供
 
 - SHIMADA Hirofumi / [@dejiko](https://github.com/dejiko)
-- [さくらインターネット](https://www.sakura.ad.jp/)
+- [さくらインターネット](https://www.sakura.ad.jp/) / [@sakura-internet](https://github.com/sakura-internet)
 
 ## Author
 
