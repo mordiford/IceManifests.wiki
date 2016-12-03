@@ -8,9 +8,9 @@
 ### 修正されたもの
 
 - ~~ステータスバー上のバッテリアイコンは **縦向き** か **テキスト** 以外使用不能なのは仕様です(CM側の問題)~~
-    - **12/3 CM側で修正されたので適用**
+    - **12/3 [CM側で修正された](https://github.com/CyanogenMod/android_frameworks_base/commit/26d3f0b1ab0c54293d89495d79e1f75065ba9f81)ので適用**
 - ~~OnePlus機: 「ジェスチャー」と「追加のボタン設定」でスイッチ色がPixelの青でなく旧来の緑になっているのは仕様です~~
-    - **11/21 [修正しました](https://github.com/mordiford/device_oppo_common/commit/8605fb86240433f37c7b9f5c5de25e16b0b92811)**
+    - **11/21 [mordifordで修正](https://github.com/mordiford/device_oppo_common/commit/8605fb86240433f37c7b9f5c5de25e16b0b92811)**
 
 ## ダウンロード
 
