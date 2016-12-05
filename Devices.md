@@ -17,6 +17,7 @@
 ### OnePlus 3 (`oneplus3`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU)
+- 持ってるのでだいたい手元でテストされてます
 - kazari-op3-kernel v2.x あります
     - みんな大好きalucardもばっちりです
     - KernelAdiutorとかは各自で入れてね
