@@ -2,7 +2,7 @@
 
 ## 既知の問題点
 
-- セットアップウィザード内でGoogleアカウントにログインするとGooglePlay開発者サービスが繰り返し強制終了するので、一旦ログインせずにさっさとセットアップウィザード抜けてからGoogleアカウントにログインしてください
+- セットアップウィザード内でGoogleアカウントにログインするとGooglePlay開発者サービスが繰り返し強制終了するかもしれないので、一旦ログインせずにさっさとセットアップウィザード抜けてからGoogleアカウントにログインしてください
 - アンテナピクトに謎の **G** 表示(4GではなくG単体)が出ますが仕様です(**AICP側**)
 
 ### 修正されたもの
@@ -23,3 +23,11 @@
 - 推奨用件(というか手元):
     - [OxygenOS Open Beta 6](http://downloads.oneplus.net/oneplus-3/oneplus_3_oxygenos_openbeta_6/)
     - [twrp-3.0.2-1-28-oneplus3.img](http://forum.xda-developers.com/devdb/project/dl/?id=21835)
+
+### Xiaomi Mi 5 (`gemini`)
+
+- [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7cVEyVThjS3RrVzg)
+- 持ってないので人柱上等な方向け
+- nanami-mi5-kernel v3.x あります
+    - OP3と同じS820なのですんなりalucard入りました
+    - KernelAdiutorとかは各自で
