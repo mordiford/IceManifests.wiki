@@ -5,8 +5,8 @@
 ![](https://avatars3.githubusercontent.com/u/5502699?v=3&s=200)
 
 - **UNOFFICIALです**
-- `android-7.1.0_r7`
-    - セキュリティパッチレベル: `2016-11-05` (最新)
+- `android-7.1.1_r4`
+    - セキュリティパッチレベル: `2016-12-05` (最新)
 - 一部機種のkernelのみ: UBERTCによる最適化
     - `gcc version 4.9.4 20160401 (UBERTC-4.9.4)`
 - 削ぎ落とされた無駄のないmanifest (以下に挙げる一部のアプリが含まれていません)
