@@ -18,7 +18,7 @@
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU)
 - 持ってるのでだいたい手元でテストされてます
-- kazari-op3-kernel v2.x あります
+- kazari-op3-kernel v3.x あります
     - みんな大好きalucardもばっちりです
     - KernelAdiutorとかは各自で入れてね
 - 推奨用件(というか手元):
