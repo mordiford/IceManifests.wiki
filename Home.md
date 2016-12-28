@@ -99,6 +99,7 @@
 - [Transifex/AICP-ja team](https://www.transifex.com/lindwurm/aicp-ja/)
     - Izumi Inami / [@droidfivex](https://github.com/droidfivex)
     - Sarisia / [@a1ces](https://github.com/a1ces)
+    - hanpen / [@hanpen914](https://github.com/hnpn914)
 
 ### 機材提供
 
