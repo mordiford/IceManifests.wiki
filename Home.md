@@ -21,12 +21,15 @@
             - わたしは [Shuttle+](https://play.google.com/store/apps/details?id=com.simplecity.amp_pro) とか
         - AICP_OTA
             - 公式以外想定されてないのでもう最初から外した
-- AICP本家に取り込まれる前の翻訳テスト版
+- AICP本家に取り込まれる前の翻訳テスト版。それとﾕｯｶﾘｰﾝ。
     - [frameworks_base](https://github.com/mordiford/frameworks_base)
     - [packages_apps_AicpExtras](https://github.com/mordiford/packages_apps_AicpExtras)
-        - Aokanizedされてます
     - [packages_apps_CMParts](https://github.com/mordiford/packages_apps_CMParts)
     - [packages_apps_Settings](https://github.com/mordiford/packages_apps_Settings)
+- ＼ﾕｯｶﾘｰﾝ／
+    - y4aのカラーコード使ってゆかりさんカラーになりました。
+    - ![](https://pbs.twimg.com/media/C0S4mlaUAAAd94W.jpg:small) ![](https://pbs.twimg.com/media/C0S4nHkUUAAOI_x.jpg:small)
+
 
 ## 更新履歴
 
