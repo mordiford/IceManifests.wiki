@@ -14,17 +14,19 @@
 
 ## ダウンロード
 
-### OnePlus 3 (`oneplus3`)
+### OnePlus 3/3T (`oneplus3`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU)
 - 持ってるのでだいたい手元でテストされてます
 - kazari-op3-kernel v3.x あります
     - みんな大好きalucardもばっちりです
     - KernelAdiutorとかは各自で入れてね
-- 推奨用件(というか手元):
+- OP3の推奨用件(というか手元):
     - [OxygenOS Open Beta 6](http://downloads.oneplus.net/oneplus-3/oneplus_3_oxygenos_openbeta_6/)
         - 旧称Community Build 3.5.5
     - [twrp-3.0.2-1-28-oneplus3.img](http://forum.xda-developers.com/devdb/project/dl/?id=21835)
+- OP3Tの推奨要件
+    - TWRP: [たぶんここ？](http://forum.xda-developers.com/oneplus-3t/development/recovery-twrp-oneplus-3t-t3507308)
 
 ### Xiaomi Mi 5 (`gemini`)
 
