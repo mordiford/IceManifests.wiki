@@ -17,10 +17,12 @@
 ### OnePlus 3/3T (`oneplus3`)
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU)
-- 持ってるのでだいたい手元でテストされてます
+- OP3は持ってるのでだいたい手元でテストされてます
+- **12/29以降はOnePlus 3Tにも対応**した**Unified**ビルドです
 - kazari-op3-kernel v3.x あります
     - みんな大好きalucardもばっちりです
     - KernelAdiutorとかは各自で入れてね
+    - OP3Tの場合クロック下がるのはそのうちなんとか
 - OP3の推奨用件(というか手元):
     - [OxygenOS Open Beta 6](http://downloads.oneplus.net/oneplus-3/oneplus_3_oxygenos_openbeta_6/)
         - 旧称Community Build 3.5.5
