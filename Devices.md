@@ -22,7 +22,8 @@
 - kazari-op3-kernel v3.x あります
     - みんな大好きalucardもばっちりです
     - KernelAdiutorとかは各自で入れてね
-    - OP3Tの場合クロック下がるのはそのうちなんとか
+    - ~~OP3Tの場合クロック下がるのはそのうちなんとか~~
+        - [修正されました](https://github.com/mordiford/kazari-op3-kernel/pull/1)。thanks: @AndroPlus-org
 - OP3の推奨用件(というか手元):
     - [OxygenOS Open Beta 6](http://downloads.oneplus.net/oneplus-3/oneplus_3_oxygenos_openbeta_6/)
         - 旧称Community Build 3.5.5
