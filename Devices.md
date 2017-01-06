@@ -38,3 +38,8 @@
 - nanami-mi5-kernel v3.x あります
     - OP3と同じS820なのですんなりalucard入りました
     - KernelAdiutorとかは各自で
+
+### Kindle Fire HDX 8.9 (`apollo`)
+
+- 画面の回転が死んでます
+- わたししか使ってるのいなくない？（要望があれば公開します）
