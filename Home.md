@@ -5,15 +5,14 @@
 ![](https://avatars3.githubusercontent.com/u/5502699?v=3&s=200)
 
 - **UNOFFICIALです**
-- `android-7.1.1_r4`
-    - セキュリティパッチレベル: `2016-12-05` (最新)
+- `android-7.1.1_r9`
+    - セキュリティパッチレベル: `2016-01-05` (最新)
 - 一部機種のkernelのみ: UBERTCによる最適化
     - `gcc version 4.9.4 20160401 (UBERTC-4.9.4)`
 - 削ぎ落とされた無駄のないmanifest (以下に挙げる一部のアプリが含まれていません)
     - apps/
         - AudioFX
-            - 動いてなさげなので
-                - あとそのうちViPER4Android使う
+            - 個人的にViPER4Android使ってるので
         - Calendar
             - Googleカレンダーとか使うでしょどうせ
         - Eleven
@@ -21,6 +20,7 @@
             - わたしは [Shuttle+](https://play.google.com/store/apps/details?id=com.simplecity.amp_pro) とか
         - AICP_OTA
             - 公式以外想定されてないのでもう最初から外した
+                - OFFICIALじゃないとビルドされないようになってるけどね…
 - AICP本家に取り込まれる前の翻訳テスト版。それとﾕｯｶﾘｰﾝ。
     - [frameworks_base](https://github.com/mordiford/frameworks_base)
     - [packages_apps_AicpExtras](https://github.com/mordiford/packages_apps_AicpExtras)
