@@ -51,7 +51,7 @@
 6. GAppsを焼く
     - 個人的にはOpenGAppsのnanoかpicoあたりが推奨
 7. その他を焼く
-    - カスタムカーネルなりSuperSUなり[Koruri-Installer](https://drive.google.com/open?id=0ByoQOmqDxjD7djJybkt3LWxhSE0)なり
+    - カスタムカーネルなりSuperSUなり[Koruri-Installer](https://androplus.org/Entry/3501/)なり
 8. 再起動
     - 正常に起動できなかったらつらい
 9. Enjoy.
