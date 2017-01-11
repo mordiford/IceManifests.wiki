@@ -87,13 +87,14 @@
 - 不具合は(できれば)gistかpastebinあたりにログ貼ってきて
 - 基本Twitter、メールは返信遅め
 - 機能追加はやる気次第で
+- ターゲットの追加予定は https://github.com/mordiford/IceManifests/projects/1 で
 
 ## サンクス（敬称略）
 
 ### ソースコード
 
 - [AICP](https://github.com/AICP)
-- [CyanogenMod](https://github.com/CyanogenMod)
+- [LineageOS](https://github.com/LineageOS)
 - [UBER ToolChain](https://bitbucket.org/UBERTC/)
 - 以上に対する貢献者と各デバイス向けリポジトリの貢献者各位
 
