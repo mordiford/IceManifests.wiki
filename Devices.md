@@ -20,18 +20,23 @@
 
 - [Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU)
 - OP3は持ってるのでだいたい手元でテストされてます
-- **12/29以降はOnePlus 3Tにも対応**した**Unified**ビルドです
+- **OnePlus 3Tにも対応**した**Unified**ビルドです
 - kazari-op3-kernel v3.x あります
     - みんな大好きalucardもばっちりです
     - KernelAdiutorとかは各自で入れてね
     - ~~OP3Tの場合クロック下がるのはそのうちなんとか~~
         - [修正されました](https://github.com/mordiford/kazari-op3-kernel/pull/1)。thanks: @AndroPlus-org
-- OP3の推奨用件(というか手元):
-    - [OxygenOS Open Beta 6](http://downloads.oneplus.net/oneplus-3/oneplus_3_oxygenos_openbeta_6/)
-        - 旧称Community Build 3.5.5
-    - [twrp-3.0.2-1-28-oneplus3.img](http://forum.xda-developers.com/devdb/project/dl/?id=21835)
-- OP3Tの推奨要件
-    - TWRP: [たぶんここ？](http://forum.xda-developers.com/oneplus-3t/development/recovery-twrp-oneplus-3t-t3507308)
+
+#### 推奨要件（手元で確認済）: 1/15以前
+
+| Device | OxygenOS | TWRP |
+|:-------|:---------|:-----|
+| OnePlus 3 | [OxygenOS Open Beta 6](http://downloads.oneplus.net/oneplus-3/oneplus_3_oxygenos_openbeta_6/) | [twrp-3.0.2-1-28-oneplus3.img](http://forum.xda-developers.com/devdb/project/dl/?id=21835) |
+| OnePlus 3T | - (情報提供求む) | [Official TWRP](http://forum.xda-developers.com/oneplus-3t/development/recovery-twrp-oneplus-3t-t3507308)
+
+#### 推奨要件: testing
+
+- ちょっとまってて
 
 ### Xiaomi Mi 5 (`gemini`)
 
