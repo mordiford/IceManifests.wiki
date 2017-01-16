@@ -104,6 +104,7 @@
     - Izumi Inami / [@droidfivex](https://github.com/droidfivex)
     - Sarisia / [@a1ces](https://github.com/a1ces)
     - hanpen / [@hanpen914](https://github.com/hnpn914)
+    - AndroPlus / [@AndroPlus-org](https://github.com/AndroPlus-org)
 
 ### 機材提供
 
