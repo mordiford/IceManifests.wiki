@@ -8,27 +8,15 @@
     - みんな大好きalucardもばっちりです
     - KernelAdiutorとかは各自で入れてね
 
-### 12/29-01/15
+### ダウンロード
 
-- [20161229-20170115 (OP3/OP3T Unified) - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7cUlXeW5MN0JhQXc)
+- [oneplus3 - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU)
 - 推奨要件は以下（OP3は手元で確認済）
 
 | Device | OxygenOS | TWRP |
 |:-------|:---------|:-----|
 | OnePlus 3 | [OxygenOS Open Beta 6](http://downloads.oneplus.net/oneplus-3/oneplus_3_oxygenos_openbeta_6/) | [twrp-3.0.2-1-28-oneplus3.img](http://forum.xda-developers.com/devdb/project/dl/?id=21835) |
 | OnePlus 3T | - (情報提供求む) | [Official TWRP](http://forum.xda-developers.com/oneplus-3t/development/recovery-twrp-oneplus-3t-t3507308)
-
-### 01/16-
-
-- [oneplus3 - Google Drive]()
-- 公式Nベースに変更、一旦OOSを焼き直すことを推奨します
-- bootloader unlockedの警告に加えてdm-verityの警告も出ますがご理解ください
-- 推奨要件は以下（検証中）
-
-| Device | OxygenOS | TWRP |
-|:-------|:---------|:-----|
-| OnePlus 3 | [OxygenOS Open Beta 9](http://downloads.oneplus.net/oneplus-3/oneplus_3_oxygenos_openbeta_9/) | [TWRP_3.0.3-0_N_oneplus3.img](https://forum.xda-developers.com/oneplus-3/development/recovery-twrp-3-0-2-0-touch-recovery-t3402999) |
-| OnePlus 3T | - | - |
 
 ## Xiaomi Mi 5 (`gemini`)
 
