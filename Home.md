@@ -109,7 +109,7 @@
 ### 機材提供
 
 - SHIMADA Hirofumi / [@dejiko](https://github.com/dejiko)
-- [さくらインターネット](https://www.sakura.ad.jp/) / [@sakura-internet](https://github.com/sakura-internet)
+- [SAKURA Internet Inc.](https://www.sakura.ad.jp/) / [@sakura-internet](https://github.com/sakura-internet)
 
 ## Author
 
