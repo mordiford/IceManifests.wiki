@@ -20,12 +20,14 @@
 
 ### 01/16-
 
-- [oneplus3 - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU)
-- 推奨要件は以下（検証中につき待たれよ）
+- [oneplus3 - Google Drive]()
+- 公式Nベースに変更、一旦OOSを焼き直すことを推奨します
+- bootloader unlockedの警告に加えてdm-verityの警告も出ますがご理解ください
+- 推奨要件は以下（検証中）
 
 | Device | OxygenOS | TWRP |
 |:-------|:---------|:-----|
-| OnePlus 3 | - | [TWRP_3.0.3-0_N_oneplus3.img](https://forum.xda-developers.com/oneplus-3/development/recovery-twrp-3-0-2-0-touch-recovery-t3402999) |
+| OnePlus 3 | [OxygenOS Open Beta 9](http://downloads.oneplus.net/oneplus-3/oneplus_3_oxygenos_openbeta_9/) | [TWRP_3.0.3-0_N_oneplus3.img](https://forum.xda-developers.com/oneplus-3/development/recovery-twrp-3-0-2-0-touch-recovery-t3402999) |
 | OnePlus 3T | - | - |
 
 ## Xiaomi Mi 5 (`gemini`)
