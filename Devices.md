@@ -40,6 +40,17 @@
 
 - [gemini - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7cVEyVThjS3RrVzg)
 
+## ZUK Z2 (`z2`)
+
+- 持ってないので人柱上等な方向け
+- 開発者によって`z2`だったり`z2_plus`だったり`z2plus`だったりするのやめろ(ここでは `z2` にしています)
+- kernelは何もしてないのですが動作報告出たらなんかやったりやらなかったりします
+
+### ダウンロード
+
+- [z2 - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7LXpVM3JmM1NSWEE)
+
+
 ## Kindle Fire HDX 8.9 (`apollo`)
 
 - 画面の回転が死んでます
