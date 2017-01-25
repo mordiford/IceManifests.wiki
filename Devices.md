@@ -8,10 +8,6 @@
     - みんな大好きalucardもばっちりです
     - KernelAdiutorとかは各自で入れてね
 
-### ダウンロード
-
-- [oneplus3 - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU)
-- 推奨要件は以下（OP3は手元で確認済）
 
 #### 旧ビルドの推奨要件
 
@@ -23,9 +19,15 @@
 #### testing の推奨要件
 
 - [Official TWRP 3.0.4-0](https://forum.xda-developers.com/oneplus-3/development/recovery-official-twrp-oneplus-3-3t-t3543391)
+    - Unifiedなので3も3Tもこれで大丈夫です
 - OOSは必須じゃ無さそうなんだけど一応気になる人はこれ焼いとくと良いかもです
     - OP3: [Collection - Flashable Zips!](https://forum.xda-developers.com/oneplus-3/how-to/radio-modem-collection-flashable-zips-t3468628)
     - OP3T: [4.0.2 Firmware flashable update zip](https://forum.xda-developers.com/oneplus-3t/how-to/firmware-4-0-2-firmware-flashable-t3540126)
+
+
+### ダウンロード
+
+- [oneplus3 - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU)
 
 ## Xiaomi Mi 5 (`gemini`)
 
