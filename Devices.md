@@ -13,10 +13,19 @@
 - [oneplus3 - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU)
 - 推奨要件は以下（OP3は手元で確認済）
 
+#### 旧ビルドの推奨要件
+
 | Device | OxygenOS | TWRP |
 |:-------|:---------|:-----|
 | OnePlus 3 | [OxygenOS Open Beta 6](http://downloads.oneplus.net/oneplus-3/oneplus_3_oxygenos_openbeta_6/) | [twrp-3.0.2-1-28-oneplus3.img](http://forum.xda-developers.com/devdb/project/dl/?id=21835) |
 | OnePlus 3T | - (情報提供求む) | [Official TWRP](http://forum.xda-developers.com/oneplus-3t/development/recovery-twrp-oneplus-3t-t3507308)
+
+#### testing の推奨要件
+
+- [Official TWRP 3.0.4-0](https://forum.xda-developers.com/oneplus-3/development/recovery-official-twrp-oneplus-3-3t-t3543391)
+- OOSは必須じゃ無さそうなんだけど一応気になる人はこれ焼いとくと良いかもです
+    - OP3: [Collection - Flashable Zips!](https://forum.xda-developers.com/oneplus-3/how-to/radio-modem-collection-flashable-zips-t3468628)
+    - OP3T: [4.0.2 Firmware flashable update zip](https://forum.xda-developers.com/oneplus-3t/how-to/firmware-4-0-2-firmware-flashable-t3540126)
 
 ## Xiaomi Mi 5 (`gemini`)
 
