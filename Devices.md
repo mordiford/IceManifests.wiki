@@ -25,7 +25,7 @@
     - KernelAdiutorとかは各自で
 - [gemini - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7cVEyVThjS3RrVzg)
 
-## ZUK Z2 (`z2`)
+## ZUK Z2 (`z2`/`z2_plus`)
 
 - 持ってないので人柱上等な方向け
 - 開発者によって `z2` だったり `z2_plus` だったり `z2plus` だったりするのやめろ
