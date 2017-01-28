@@ -38,6 +38,7 @@
 ## Nubia Z9 Max (`nx512j`)
 
 - S810のほうじゃないぞ！
+- TWRPに合わせてNX512Jになってます
 - 持ってないので以下略
 - [nx512j - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7LXNsZzFrVUJOUFU)
 
