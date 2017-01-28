@@ -18,6 +18,8 @@
         - Eleven
             - お好みの音楽プレイヤーあるでしょ皆さん
             - わたしは [Shuttle+](https://play.google.com/store/apps/details?id=com.simplecity.amp_pro) とか
+        - Gello
+            - ~~これいる？~~
         - AICP_OTA
             - 公式以外想定されてないのでもう最初から外した
                 - OFFICIALじゃないとビルドされないようになってるけどね…
