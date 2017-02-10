@@ -1,5 +1,6 @@
 ## 既知の問題点
 
+- https://github.com/mordiford/IceManifests/issues?q=is%3Aopen+is%3Aissue も参照
 - 「通知を強制的に展開」(AicpExtras)していると通知を長押ししてもアプリの通知に対する設定項目が表示されない
     - 仕様です
 
