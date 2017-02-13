@@ -31,7 +31,11 @@
 - ＼ﾕｯｶﾘｰﾝ／
     - y4aのカラーコード使ってゆかりさんカラーになりました。
     - ![](https://pbs.twimg.com/media/C0S4mlaUAAAd94W.jpg:small) ![](https://pbs.twimg.com/media/C0S4nHkUUAAOI_x.jpg:small)
-
+- MagiskがAICP本家に入りましたがrevertしています
+    - 入れたいなら各自で入れてくれ、わたしは使わないぞというスタンスです
+    - SafetyNetなにそれおいしいの？
+    - SuperSU(System-Mode)派なので…
+    - というかkernelに手を入れてる機種が多いのでsystemless rootの保証はできません
 
 ## 更新履歴
 
