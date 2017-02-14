@@ -14,8 +14,9 @@
 - [Official TWRP 3.0.4-0](https://forum.xda-developers.com/oneplus-3/development/recovery-official-twrp-oneplus-3-3t-t3543391)
     - Unifiedなので3も3Tもこれで大丈夫です
 - OOS4ベースになりましたが、新たに焼き直してから来る必要は無くて以下のFW+Modemを焼いとけば大丈夫そうです
+- **2/13以降はOOS4.0.3のものが必要です**
     - OP3: [Collection - Flashable Zips!](https://forum.xda-developers.com/oneplus-3/how-to/radio-modem-collection-flashable-zips-t3468628)
-    - OP3T: [4.0.2 Firmware flashable update zip](https://forum.xda-developers.com/oneplus-3t/how-to/firmware-4-0-2-firmware-flashable-t3540126)
+    - OP3T: https://www.androidfilehost.com/?fid=529152257862702435
 
 ## Xiaomi Mi 5 (`gemini`)
 
