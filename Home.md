@@ -63,7 +63,7 @@
     - ~~SafetyNetなにそれおいしいの？~~
     - root/suの導入は各自でお好みのを入れてください
     - わたしはSuperSU(System-Mode)派なので…
-    - というかkernelに手を入れてる機種が多いのでsystemless rootの保証はできません
+    - というかkernelに手を入れてたり、少なくともPermissiveになってる機種が多いのでSafetyNet/CTS周りは保証できないです…
 
 ## 更新履歴
 
