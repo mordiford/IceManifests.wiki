@@ -32,7 +32,8 @@
 - 開発者によって `z2` だったり `z2_plus` だったり `z2plus` だったりするのやめろ
     - ~~ここでは先行してNightlyが配信されているMoKeeに合わせて `z2` にしていますが、TWRPがどうなのかまだ確認が取れてないのと `z2_plus` で開発が活発ぽいので要検討~~
     - `z2_plus` で作り直してます
-- kernelは何もしてないのですが動作報告出たのでそのうちなんかやったりやらなかったりします
+- ~~kernelは何もしてないのですが動作報告出たのでそのうちなんかやったりやらなかったりします~~
+    - alucard入れました
 - [z2 - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7LXpVM3JmM1NSWEE)
 
 ## Nubia Z9 Max (`nx512j`)
