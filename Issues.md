@@ -3,6 +3,7 @@
 - https://github.com/mordiford/IceManifests/issues?q=is%3Aopen+is%3Aissue も参照
 - 「通知を強制的に展開」(AicpExtras)していると通知を長押ししてもアプリの通知に対する設定項目が表示されない
     - 仕様です
+- クイック設定のタイルを上まで持っていこうとするとうまく行かないのはNougat共通の問題ぽいです
 
 ## 修正されたもの
 
