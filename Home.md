@@ -31,8 +31,8 @@
 
 ## 特徴
 
-- `android-7.1.1_r9`
-    - セキュリティパッチレベル: `2016-01-05`
+- `android-7.1.1_r21`
+    - セキュリティパッチレベル: `2016-02-05`
 - 一部(`arm64`)機種のkernelのみ: UBERTCによる最適化
     - `gcc version 4.9.4 20160401 (UBERTC-4.9.4)`
 - 更に一部機種のkernel: cpufreq_alucard の追加
@@ -51,20 +51,20 @@
         - AICP_OTA
             - 公式以外想定されてないのでもう最初から外した
                 - OFFICIALじゃないとビルドされないようになってるけどね…
-- AICP本家に取り込まれる前の翻訳テスト版。それとﾕｯｶﾘｰﾝ。
+- AICP本家に取り込まれる前の翻訳テスト版。
     - [frameworks_base](https://github.com/mordiford/frameworks_base)
     - [packages_apps_AicpExtras](https://github.com/mordiford/packages_apps_AicpExtras)
     - [packages_apps_CMParts](https://github.com/mordiford/packages_apps_CMParts)
     - [packages_apps_Settings](https://github.com/mordiford/packages_apps_Settings)
-- ＼ﾕｯｶﾘｰﾝ／
+- ＼ﾕｯｶﾘｰﾝ／ (2016/12/22 - 2017/03/02 限定)
     - y4aのカラーコード使ってゆかりさんカラーになりました。
     - ![](https://pbs.twimg.com/media/C0S4mlaUAAAd94W.jpg:small) ![](https://pbs.twimg.com/media/C0S4nHkUUAAOI_x.jpg:small)
 - SlimOTAによる新着ビルド通知をそろそろ始めます
 - **[Magisk](https://forum.xda-developers.com/apps/magisk/official-magisk-v7-universal-systemless-t3473445)**がAICP本家に入りましたがrevertしています
     - ~~SafetyNetなにそれおいしいの？~~
     - root/suの導入は各自でお好みのを入れてください
-    - わたしはSuperSU(System-Mode)派なので…
     - というかkernelに手を入れてたり、少なくともPermissiveになってる機種が多いのでSafetyNet/CTS周りは保証できないです…
+        - SafetyNet/CTS通して使いたい人はEnforcing推奨
 
 ## 更新履歴
 
