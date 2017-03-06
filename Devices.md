@@ -11,7 +11,7 @@
 
 #### 推奨要件
 
-- [Official TWRP 3.0.4-1](https://forum.xda-developers.com/oneplus-3/development/recovery-official-twrp-oneplus-3-3t-t3543391)
+- [Official TWRP 3.0.4-1](https://forum.xda-developers.com/oneplus-3/oneplus-3--3t-cross-device-development/recovery-official-twrp-oneplus-3-3t-t3543391)
     - Unifiedなので3も3Tもこれで大丈夫です
 - OOS4ベースになりましたが、新たに焼き直してから来る必要は無くて以下のFW+Modemを焼いとけば大丈夫そうです
 - **2/13以降はOOS4.0.3のものが必要です**
