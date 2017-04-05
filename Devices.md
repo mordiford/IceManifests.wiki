@@ -29,25 +29,10 @@
 ## ZUK Z2 (`z2`/`z2_plus`)
 
 - 持ってないので人柱上等な方向け
-- 開発者によって `z2` だったり `z2_plus` だったり `z2plus` だったりするのやめろ
-    - ~~ここでは先行してNightlyが配信されているMoKeeに合わせて `z2` にしていますが、TWRPがどうなのかまだ確認が取れてないのと `z2_plus` で開発が活発ぽいので要検討~~
-    - `z2_plus` で作り直してます
-- ~~kernelは何もしてないのですが動作報告出たのでそのうちなんかやったりやらなかったりします~~
-    - alucard入れました
+- 実機がないのでU-Touch周りが全然わからん
+- alucard入れました
     - [miyu-z2-kernel](https://github.com/mordiford/miyu-z2-kernel/tree/miyu-v1)
 - [z2_plus - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7LXpVM3JmM1NSWEE)
-
-## Nubia Z9 Max (`nx512j`)
-
-- S810のほうじゃないぞ！
-- TWRPに合わせてNX512Jになってます
-- 持ってないので以下略
-- [nx512j - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7LXNsZzFrVUJOUFU)
-
-## Zenfone Max (`Z010D`)
-
-- 持ってないので以下略
-- [Z010D - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7T3pyWFhOSGh4Z3M)
 
 ## Kindle Fire HDX 8.9 (`apollo`)
 
