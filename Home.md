@@ -25,7 +25,7 @@
     - 大きめの変更が入ると、何かを犠牲にしながら何かの改善が行われたり行われなかったりします
     - 報告が直接飛んでこない問題は一生直しようがないので、一人で愚痴る暇があったら報告を投げてください
 - 起動しなくても笑って許してkernelだけ焼き直すとか、自分なりに試してくれるとこっちでの原因の切り分けが一段階楽になります。無理にとは言わないが
-- 不具合は(できれば)gistかpastebinあたりにログ貼ってきてくれると助かります
+- 不具合は(できれば)[gist](https://gist.github.com/)か[pastebin](https://pastebin.com/)か[hastebin](https://www.hastebin.com/)あたりにログ貼ってきてくれると助かります
 - 基本Twitter、メールは返信遅め
 - ターゲットの追加予定は https://github.com/mordiford/IceManifests/projects/1 で
 
@@ -54,7 +54,6 @@
 - AICP本家に取り込まれる前の翻訳テスト版。
     - [frameworks_base](https://github.com/mordiford/frameworks_base)
     - [packages_apps_AicpExtras](https://github.com/mordiford/packages_apps_AicpExtras)
-    - [packages_apps_CMParts](https://github.com/mordiford/packages_apps_CMParts)
     - [packages_apps_Settings](https://github.com/mordiford/packages_apps_Settings)
 - ＼ﾕｯｶﾘｰﾝ／ (2016/12/22 - 2017/03/02 限定)
     - y4aのカラーコード使ってゆかりさんカラーになりました。
@@ -86,7 +85,7 @@
 6. GAppsを焼く
     - 個人的にはOpenGAppsのnanoかpicoあたりが推奨
 7. その他を焼く
-    - カスタムカーネルなりSuperSUなり[Koruri-Installer](https://androplus.org/Entry/3501/)なり
+    - カスタムカーネルなりSUなり[Koruri-Installer](https://androplus.org/Entry/3501/)なり
 8. 再起動
     - 正常に起動できなかったらつらい
 9. Enjoy.
@@ -99,7 +98,7 @@
 3. GAppsを焼く
     - アップデート時はいるとかいらないとか言われるけどわたしは焼く派
 4. その他を焼く
-    - カスタムカーネルなりSuperSUなりKoruri-Installerなり
+    - カスタムカーネルなりSUなりKoruri-Installerなり
 5. `Dalvik/ART Cache` を Wipe する
     - だいじ
 6. 再起動
