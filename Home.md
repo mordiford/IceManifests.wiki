@@ -59,11 +59,13 @@
     - y4aのカラーコード使ってゆかりさんカラーになりました。
     - ![](https://pbs.twimg.com/media/C0S4mlaUAAAd94W.jpg:small) ![](https://pbs.twimg.com/media/C0S4nHkUUAAOI_x.jpg:small)
 - SlimOTAによる新着ビルド通知をそろそろ始めます
-- **[Magisk](https://forum.xda-developers.com/apps/magisk/official-magisk-v7-universal-systemless-t3473445)**がAICP本家に入りましたがrevertしています
+- **[Magisk](https://forum.xda-developers.com/apps/magisk/official-magisk-v7-universal-systemless-t3473445)** がAICP本家に入りましたがrevertしています
+    - 嫌いではないんだけどデフォルトにすることに疑念が有るので。
+        - 詳細は http://dev.maud.io/entry/2017/04/07/i-dont-like-embed-magisk
     - ~~SafetyNetなにそれおいしいの？~~
     - root/suの導入は各自でお好みのを入れてください
-    - というかkernelに手を入れてたり、少なくともPermissiveになってる機種が多いのでSafetyNet/CTS周りは保証できないです…
-        - SafetyNet/CTS通して使いたい人はEnforcing推奨
+    - というかkernelに手を入れてたりするのであんまりSafetyNet/CTS周りは保証できないです…
+        - あとSafetyNet/CTS通して使いたい人はEnforcing推奨
 
 ## 更新履歴
 
