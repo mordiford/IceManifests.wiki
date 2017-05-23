@@ -27,7 +27,7 @@
 
 ## ZUK Z2 (`z2`/`z2_plus`)
 
-- 持ってないので人柱上等な方向け
+- 持ってないので（以下略）
 - 実機がないのでU-Touch周りが全然わからん
 - alucard入れました
     - [miyu-z2-kernel](https://github.com/mordiford/miyu-z2-kernel/tree/miyu-v1)
@@ -35,9 +35,15 @@
 
 ## Xiaomi Mi Max Pro/Prime (`helium`)
 
-- 持ってないので人柱上等な方向け
+- 持ってない（以下略）
 - 通常のMi Max (`hydrogen`) とは互換性がないので注意
 - [helium - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7dS1Rb0xHbF9Rems)
+
+## Nubia Z9 Max (`nx512j`)
+
+- S810のほうじゃないぞ！
+- 持（以下略）
+- [nx512j - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7LXNsZzFrVUJOUFU)
 
 ## Kindle Fire HDX 8.9 (`apollo`)
 
