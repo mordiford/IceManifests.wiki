@@ -25,6 +25,13 @@
     - KernelAdiutorとかは各自で
 - [gemini - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7cVEyVThjS3RrVzg)
 
+## Xiaomi Mi 5s (`capricorn`)
+
+- 持ってないので人柱上等な方向け
+- Mi 5s Plusではないです
+- nanami-mi5-kernel が動いています(defconfig違い)
+- [capricorn - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7d1I0cWswa1lMaTQ)
+
 ## ZUK Z2 (`z2`/`z2_plus`)
 
 - 持ってないので（以下略）
