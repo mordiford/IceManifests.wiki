@@ -26,15 +26,14 @@
     - 報告が直接飛んでこない問題は一生直しようがないので、一人で愚痴る暇があったら報告を投げてください
 - 起動しなくても笑って許してkernelだけ焼き直すとか、自分なりに試してくれるとこっちでの原因の切り分けが一段階楽になります。無理にとは言わないが
 - 不具合は(できれば)[gist](https://gist.github.com/)か[pastebin](https://pastebin.com/)か[hastebin](https://www.hastebin.com/)あたりにログ貼ってきてくれると助かります
-- 基本Twitter、メールは返信遅め
+- 基本Twitterか[Mastodon](https://github.com/lindwurm/mastodon/wiki/Accounts)、メールは返信遅め
 - ターゲットの追加予定は https://github.com/mordiford/IceManifests/projects/1 で
 
 ## 特徴
 
-- `android-7.1.2_r8`
-    - セキュリティパッチレベル: `2016-05-05`
-- ~~UBERTCによる最適化~~ **廃止**
-- 更に一部機種のkernel: cpufreq_alucard の追加
+- `android-7.1.2_r17`
+    - セキュリティパッチレベル: `2016-06-05`
+- 一部機種のkernel: cpufreq_alucard の追加
     - 快適な動作とそこそこなバッテリ持ちを両立できる、一押しのCPUガバナ
 - 削ぎ落とされた無駄のないmanifest (以下に挙げる一部のアプリが含まれていません)
     - apps/
@@ -44,9 +43,7 @@
             - Googleカレンダーとか使うでしょどうせ
         - Eleven
             - お好みの音楽プレイヤーあるでしょ皆さん
-            - わたしは [Shuttle+](https://play.google.com/store/apps/details?id=com.simplecity.amp_pro) とか
-        - Gello
-            - ~~これいる？~~
+            - わたしは [Shuttle+](https://play.google.com/store/apps/details?id=com.simplecity.amp_pro) とかGPMとか
         - AICP_OTA
             - 公式以外想定されてないのでもう最初から外した
                 - OFFICIALじゃないとビルドされないようになってるけどね…
@@ -54,9 +51,6 @@
     - [frameworks_base](https://github.com/mordiford/frameworks_base)
     - [packages_apps_AicpExtras](https://github.com/mordiford/packages_apps_AicpExtras)
     - [packages_apps_Settings](https://github.com/mordiford/packages_apps_Settings)
-- ＼ﾕｯｶﾘｰﾝ／ (2016/12/22 - 2017/03/02 限定)
-    - y4aのカラーコード使ってゆかりさんカラーになりました。
-    - ![](https://pbs.twimg.com/media/C0S4mlaUAAAd94W.jpg:small) ![](https://pbs.twimg.com/media/C0S4nHkUUAAOI_x.jpg:small)
 - SlimOTAによる新着ビルド通知をそろそろ始めます
 - **[Magisk](https://forum.xda-developers.com/apps/magisk/official-magisk-v7-universal-systemless-t3473445)** がAICP本家に入りましたがrevertしています
     - 嫌いではないんだけどデフォルトにすることに疑念が有るので。
@@ -86,7 +80,7 @@
 6. GAppsを焼く
     - 個人的にはOpenGAppsのnanoかpicoあたりが推奨
 7. その他を焼く
-    - カスタムカーネルなりSUなり[Koruri-Installer](https://androplus.org/Entry/3501/)なり
+    - カスタムカーネルなりMagiskなりSUなり[Koruri-Installer](https://androplus.org/Entry/3501/)なり
 8. 再起動
     - 正常に起動できなかったらつらい
 9. Enjoy.
@@ -99,7 +93,7 @@
 3. GAppsを焼く
     - アップデート時はいるとかいらないとか言われるけどわたしは焼く派
 4. その他を焼く
-    - カスタムカーネルなりSUなりKoruri-Installerなり
+    - カスタムカーネルなりMagiskなりSUなりKoruri-Installerなり
 5. `Dalvik/ART Cache` を Wipe する
     - だいじ
 6. 再起動
@@ -119,7 +113,7 @@
 
 - [AICP](https://github.com/AICP)
 - [LineageOS](https://github.com/LineageOS)
-- [UBER ToolChain](https://bitbucket.org/UBERTC/)
+- [AOSPA](https://github.com/AOSPA)
 - 以上に対する貢献者と各デバイス向けリポジトリの貢献者各位
 
 ### 翻訳協力
@@ -143,9 +137,14 @@
     - Wishlistのリンクあり
 - Twitter: https://twitter.com/lindwurm
     - たぶん窓口。日本語でおｋ
+- Mastodon: https://mstdn.maud.io/@hota
+    - 最近はこっちが活発。
+    - メンテ時は[ここ](https://github.com/lindwurm/mastodon/wiki/Accounts)参照
 - GitHub: https://github.com/lindwurm
     - org: https://github.com/mordiford
         - こっちがAndroid方面の拠点
+- GitLab: https://gitlab.com/lindwurm
+    - ときどき
 - xda: http://forum.xda-developers.com/member.php?u=6024671
     - 頻度低め
 - 寄付: GitHubのプロフィールに書いてるメールアドレス宛にAmazonギフト券とか頂けると今後も活動を継続していく支えになります
