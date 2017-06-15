@@ -52,6 +52,12 @@
 - 持（以下略）
 - [nx512j - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7LXNsZzFrVUJOUFU)
 
+## LeEco Le Max 2 (`x2`)
+
+- 持（以下略）
+- kernelはmsm8996だし気が向いたらやるかもしれないしやらないかもしれない
+- [x2 - Google Drive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7Y1hIQWlEMDYtZ28)
+
 ## Kindle Fire HDX 8.9 (`apollo`)
 
 - 画面の回転が死んでます
