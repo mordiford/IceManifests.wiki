@@ -1,0 +1,1 @@
+[![](https://lindwurm.neocities.org/img/discord_banner_mini.png)](https://bit.ly/hellolineage)
