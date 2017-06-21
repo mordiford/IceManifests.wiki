@@ -1,5 +1,5 @@
 | Manufacturer | device | codename | have? | alucard? | link |
-|:---:|:---:|:---:|:---:|:---:|:---:|
+|---:|:---|:---:|:---:|:---:|:---:|
 | OnePlus | 3/3T | oneplus3 | :o: | [kazari](https://github.com/mordiford/kazari-op3-kernel) | [gDrive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU) |
 | Amazon | Kindle Fire HDX 8.9 (2013) | apollo | :o: | ✖️ | [gDrive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7elFDaEhMU2w2TnM) |
 | Google (LGE) | Nexus 5 | hammerhead | :o: | ✖️ | [gDrive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7WHk0b282QmczWGc) |
