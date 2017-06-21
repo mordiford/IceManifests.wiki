@@ -1,5 +1,7 @@
 # AICP-n-12.1-mordiford
 
+[![](https://lindwurm.neocities.org/img/discord_banner_mini.png)](https://bit.ly/hellolineage)
+
 * Japanese
 
 ## 注意事項
