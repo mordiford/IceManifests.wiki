@@ -37,10 +37,8 @@
     - セキュリティパッチレベル: `2016-06-05`
 - 一部機種のkernel: cpufreq_alucard の追加
     - 快適な動作とそこそこなバッテリ持ちを両立できる、一押しのCPUガバナ
-- 削ぎ落とされた無駄のないmanifest (以下に挙げる一部のアプリが含まれていません)
+- 以下に挙げる一部のアプリが含まれていません
     - apps/
-        - AudioFX
-            - 個人的にViPER4Android使ってるので
         - Calendar
             - Googleカレンダーとか使うでしょどうせ
         - Eleven
@@ -53,7 +51,8 @@
     - [frameworks_base](https://github.com/mordiford/frameworks_base)
     - [packages_apps_AicpExtras](https://github.com/mordiford/packages_apps_AicpExtras)
     - [packages_apps_Settings](https://github.com/mordiford/packages_apps_Settings)
-- SlimOTAによる新着ビルド通知をそろそろ始めます
+- SlimOTAによる新着ビルド通知を始めました
+    - 普通に焼いてもらうけどね
 - **[Magisk](https://forum.xda-developers.com/apps/magisk/official-magisk-v7-universal-systemless-t3473445)** がAICP本家に入りましたがrevertしています
     - 嫌いではないんだけどデフォルトにすることに疑念が有るので。
         - 詳細は http://dev.maud.io/entry/2017/04/07/i-dont-like-embed-magisk
@@ -115,7 +114,6 @@
 
 - [AICP](https://github.com/AICP)
 - [LineageOS](https://github.com/LineageOS)
-- [AOSPA](https://github.com/AOSPA)
 - 以上に対する貢献者と各デバイス向けリポジトリの貢献者各位
 
 ### 翻訳協力
