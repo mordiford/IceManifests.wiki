@@ -1,5 +1,7 @@
 ## Supported
 
+[![](https://lindwurm.neocities.org/img/download_mini.png)](https://cloud.akane.blue/s/uQr48Usy2zY7SxF)
+
 | Manufacturer | device | codename | have? | alucard? | DL | DL |
 |---:|:---|:---:|:---:|:---:|:---:|:---:|
 | OnePlus | 3/3T | `oneplus3` | :o: | [kazari](https://github.com/mordiford/kazari-op3-kernel) | [gDrive](https://drive.google.com/drive/folders/0ByoQOmqDxjD7bXlOX0NSU1VaMVU) | [AkaneCloud](https://cloud.akane.blue/s/uQr48Usy2zY7SxF?path=%2Foneplus3) |
