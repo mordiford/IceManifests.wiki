@@ -33,8 +33,8 @@
 
 ## 特徴
 
-- `android-7.1.2_r17`
-    - セキュリティパッチレベル: `2016-06-05`
+- `android-7.1.2_r29`
+    - セキュリティパッチレベル: `2017-09-05`
 - 一部機種のkernel: cpufreq_alucard の追加
     - 快適な動作とそこそこなバッテリ持ちを両立できる、一押しのCPUガバナ
 - 以下に挙げる一部のアプリが含まれていません
@@ -50,7 +50,6 @@
 - AICP本家に取り込まれる前の翻訳テスト版。
     - [frameworks_base](https://github.com/mordiford/frameworks_base)
     - [packages_apps_AicpExtras](https://github.com/mordiford/packages_apps_AicpExtras)
-    - [packages_apps_Settings](https://github.com/mordiford/packages_apps_Settings)
 - SlimOTAによる新着ビルド通知を始めました
     - 普通に焼いてもらうけどね
 - **[Magisk](https://forum.xda-developers.com/apps/magisk/official-magisk-v7-universal-systemless-t3473445)** がAICP本家に入りましたがrevertしています
@@ -106,7 +105,7 @@
 - [Devices](https://github.com/mordiford/IceManifests/wiki/Devices) を参照のこと。
 - 追加・廃止は動作報告の届き具合とかで需要を見て判断します。
 - 廃止はアナウンスしたあとでも必要があれば覆せるので要望と動作報告は投げて欲しいです
-    - Google Driveでダウンロード数見れないのでユーザ数把握してません
+    - 正確なユーザ数把握してません
 
 ## サンクス（敬称略）
 
