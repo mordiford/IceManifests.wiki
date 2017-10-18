@@ -3,7 +3,7 @@
 [![](https://lindwurm.neocities.org/img/download_mini.png)](https://cloud.akane.blue/nextcloud/s/uQr48Usy2zY7SxF)
 
 | Manufacturer | device | codename | have? | alucard? | DL |
-|---:|:---|:---:|:---:|:---:|:---:|:---:|
+|---:|:---|:---:|:---:|:---:|:---:|
 | OnePlus | 3/3T | `oneplus3` | :o: | [kazari](https://github.com/mordiford/kazari-op3-kernel) | [AkaneCloud](https://cloud.akane.blue/nextcloud/s/uQr48Usy2zY7SxF?path=%2Foneplus3) |
 | Amazon | Kindle Fire HDX 8.9 (2013) | `apollo` | :o: | ✖️ | [AkaneCloud](https://cloud.akane.blue/nextcloud/s/uQr48Usy2zY7SxF?path=%2Fapollo) |
 | Google (LGE) | Nexus 5 | `hammerhead` | :o: | ✖️ | [AkaneCloud](https://cloud.akane.blue/nextcloud/s/uQr48Usy2zY7SxF?path=%2Fhammerhead) |
