@@ -1,4 +1,4 @@
-# AICP-n-12.1-mordiford
+# AICP-mordiford
 
 [![](https://lindwurm.neocities.org/img/discord_banner_mini.png)](https://bit.ly/hellolineage)
 
@@ -23,7 +23,6 @@
 - **持っていない機種向けへの対応は、単なるユーザではなくテスターとして協力していただくことを前提としています**
     - 持ってない以上、何が動いて何が動いてないかは分からない部分が多いので動作報告は積極的に投げてください
     - 動作等の報告が一切無い機種は需要がないと判断し、最悪の場合提供を打ち切ることがあります
-        - Google DriveでDL数を確認する手段を持っていないので…
     - 大きめの変更が入ると、何かを犠牲にしながら何かの改善が行われたり行われなかったりします
     - 報告が直接飛んでこない問題は一生直しようがないので、一人で愚痴る暇があったら報告を投げてください
 - 起動しなくても笑って許してkernelだけ焼き直すとか、自分なりに試してくれるとこっちでの原因の切り分けが一段階楽になります。無理にとは言わないが
@@ -34,8 +33,8 @@
 ## 特徴
 
 - `android-7.1.2`
-    - セキュリティパッチレベル: `2017-10-05`
-- KRACK対応済
+    - セキュリティパッチレベル: `2017-11-06`
+- KRACK, Blueborne対応済
 - 一部機種のkernel: cpufreq_alucard の追加
     - 快適な動作とそこそこなバッテリ持ちを両立できる、一押しのCPUガバナ
 - 以下に挙げる一部のアプリが含まれていません
@@ -118,6 +117,7 @@
 
 ### 翻訳協力
 
+- [Crowdin/AICP Translators](https://crowdin.com/project/aicp)
 - [Transifex/AICP-ja team](https://www.transifex.com/lindwurm/aicp-ja/)
     - Izumi Inami / [@droidfivex](https://github.com/droidfivex)
     - Sarisia / [@a1ces](https://github.com/a1ces)
