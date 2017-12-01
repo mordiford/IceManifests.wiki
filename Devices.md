@@ -1,3 +1,9 @@
+# AICP-o-13.0 (Android 8.0.0)
+
+- soon™
+
+# AICP-n-12.1 (Android 7.1.2)
+
 ## Supported
 
 [![](https://lindwurm.neocities.org/img/download_mini.png)](https://cloud.akane.blue/nextcloud/s/PbGugWPefp9fFNZ)
